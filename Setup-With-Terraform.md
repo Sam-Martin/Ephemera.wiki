@@ -34,7 +34,7 @@ This is used to encrypt the API key we'll be using to sign the S3 upload URLs
     1. The default AWS account ID `080863329876` with your own AWS account ID.
     2. The `Access-Control-Allow-Origin`  of `http://ephemera.sammart.in` with the url of your implementation
 6. `.\aws-api-import.cmd -c ..\Ephemera\api-gateway\ephemera-swagger-spec.json`
-7. `.\aws-api-import.cmd -c ..\Ephemera\api-gateway\ephemera-swagger-spec.json -d prod -u <api-id output from previous cmd>` 
+7. `.\aws-api-import.cmd ..\Ephemera\api-gateway\ephemera-swagger-spec.json -d prod -u <api-id output from previous cmd>` 
 
 
 ##### 6) Setup the website

@@ -1,4 +1,5 @@
 This page details the steps required for a manual setup if you choose not to use Terraform
+<iframe src="//giphy.com/embed/l41lHcOVaBJnKnbEs" width="480" height="348" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="http://giphy.com/gifs/l41lHcOVaBJnKnbEs">via GIPHY</a></p>
 ## Setup
 Ensure you have the AWS PowerShell cmdlets [installed and configured](http://docs.aws.amazon.com/powershell/latest/userguide/pstools-getting-started.html).  
 

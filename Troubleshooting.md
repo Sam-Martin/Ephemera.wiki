@@ -1,4 +1,4 @@
-# Install-Ephemera.ps1 throws Terraform error
+## Install-Ephemera.ps1 throws Terraform error
 ```
 Error applying plan:
 

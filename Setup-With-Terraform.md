@@ -36,3 +36,6 @@ Execute `Install-Ephemera.ps1` and pass the variables requested.
 
 ##### 7) Done!
 1. Browse your website bucket's URL and try uploading a secret!  
+
+### Troubleshooting
+See [Wiki - Troubleshooting](https://github.com/Sam-Martin/Ephemera/wiki/Troubleshooting) for FAQs, or raise an issue if necessary.

@@ -17,4 +17,4 @@
 
 # Decommission Steps
 1. Follow steps 1-4 from the deployment steps
-2. `Invoke-PSSake -taskList destroy`
+2. `Invoke-PSake -taskList destroy`
